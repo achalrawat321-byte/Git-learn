@@ -6,3 +6,6 @@ function login(){
 
 login();
 
+function footer(){
+    console.log("This is the footer of the web-page");
+}
