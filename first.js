@@ -9,3 +9,7 @@ function dashboard(){
     console.log("Welcome to the dashboard");
 }
 dashboard();
+
+function logout(){
+    console.log("Logout successful");
+}
