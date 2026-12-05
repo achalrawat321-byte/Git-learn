@@ -15,3 +15,7 @@ function logout(){
 }function footer(){
     console.log("This is the footer of the web-page");
 }
+
+function endTitle(){
+    console.log("This is the end of the web-page");
+}
