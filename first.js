@@ -5,4 +5,7 @@ function login(){
 }
 
 login();
-
+function dashboard(){
+    console.log("Welcome to the dashboard");
+}
+dashboard();
