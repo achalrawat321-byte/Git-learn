@@ -5,7 +5,13 @@ function login(){
 }
 
 login();
+function dashboard(){
+    console.log("Welcome to the dashboard");
+}
+dashboard();
 
-function footer(){
+function logout(){
+    console.log("Logout successful");
+}function footer(){
     console.log("This is the footer of the web-page");
 }
