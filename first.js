@@ -31,3 +31,12 @@ function header(){
 function newFeature(){
     console.log("This is a new feature added to the web-page");
 }
+
+//more functions
+function contactUs(){
+    console.log("This is the contact us page");
+}
+
+function aboutUs(){
+    console.log("This is the about us page");
+}
