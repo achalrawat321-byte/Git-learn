@@ -39,4 +39,9 @@ function contactUs(){
 
 function aboutUs(){
     console.log("This is the about us page");
+
+// main mai direct push karke check kar raha hu
+
+function Tester(){
+    console.log("Testing the gitcommands");
 }
