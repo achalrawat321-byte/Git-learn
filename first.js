@@ -19,3 +19,10 @@ function logout(){
 function endTitle(){
     console.log("This is the end of the web-page");
 }
+
+
+// main mai direct push karke check kar raha hu
+
+function Tester(){
+    console.log("Testing the gitcommands");
+}
